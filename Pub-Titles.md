@@ -14,3 +14,13 @@ List out tentative publication titles and corresponding url if a draft has been 
 
 - http://biorxiv.org/content/early/2015/03/13/012831
 - https://github.com/che625/olson-ms-nb
+
+4) **Evidence of *Ostrea lurida* (Carpenter 1864) population structure in Puget Sound, WA**
+
+- https://peerj.com/preprints/704v2/
+- https://github.com/jheare/OluridaSurvey2014
+
+5) **Stress resilience gene expression differences between *Ostrea lurida* populations in Puget Sound, WA**
+
+- https://github.com/jheare/Resilience-Project/blob/master/Materials-Methods.md
+- https://github.com/jheare/Resilience-Project
