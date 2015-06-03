@@ -8,3 +8,9 @@ List out tentative publication titles and corresponding url if a draft has been 
 2) **Influence of breeding design on genetic diversity in a brooding oyster, Ostrea lurida**
 
 - https://docs.google.com/document/d/1C-xshX1Gg_-ZiSBs45mvNrandACARDHv3CIK1haAh4U/edit?usp=sharing
+
+
+3) **Indication of family-specific DNA methylation patterns in developing oysters**
+
+- http://biorxiv.org/content/early/2015/03/13/012831
+- https://github.com/che625/olson-ms-nb
