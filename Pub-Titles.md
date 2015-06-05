@@ -37,7 +37,7 @@ List out tentative publication titles and corresponding url if a draft has been 
 
 - https://docs.google.com/document/d/11zGFXFa4ODBjBVRXOH3-ly2NQ7w3LrrpGce4w31PflA/edit?usp=sharing
 
-10) **Transcriptome sequencing in the Olympia oyster **
+10) **Transcriptome sequencing in the Olympia oyster**
 
 - https://docs.google.com/document/d/1Hxg5bNDBM3B3O_Ngwo6qqjRGUxZjJjBIIQBqr-17KsY/edit#
 
