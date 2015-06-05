@@ -24,3 +24,25 @@ List out tentative publication titles and corresponding url if a draft has been 
 
 - https://github.com/jheare/Resilience-Project/blob/master/Materials-Methods.md
 - https://github.com/jheare/Resilience-Project
+
+6) **Ostrea lurida anesthesia**
+
+7) **Up in Arms: Immune and Nervous System Response To Sea Star Wasting Disease**
+
+8) **Influence of Ethynl-Estradiol on DNA Methylation in oysters**
+
+- https://docs.google.com/document/d/1JaXBgDP_BECybpc4RKxhRPYqiaH9Mj2hMvo68tlt-n4/edit
+
+9) **Protein expression profiles during sexual maturation in Geoduck**
+
+- https://docs.google.com/document/d/11zGFXFa4ODBjBVRXOH3-ly2NQ7w3LrrpGce4w31PflA/edit?usp=sharing
+
+10) **Transcriptome sequencing in the Olympia oyster **
+
+- https://docs.google.com/document/d/1Hxg5bNDBM3B3O_Ngwo6qqjRGUxZjJjBIIQBqr-17KsY/edit#
+
+11) **Abalone transcriptome**
+
+12) **An investigation into Seapen behaviour and glowing**
+
+- https://docs.google.com/document/d/1cmJKgJZ55wJTxqHJyjghMW-6cflsoIo8eL9vNCIkAy8/edit?usp=sharing
