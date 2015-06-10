@@ -49,3 +49,8 @@ List out tentative publication titles and corresponding url if a draft has been 
 12) **An investigation into Seapen behaviour and glowing** ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 - https://docs.google.com/document/d/1cmJKgJZ55wJTxqHJyjghMW-6cflsoIo8eL9vNCIkAy8/edit?usp=sharing
+
+13) **Temperature influence on DNA methylation in oysters** ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+- https://www.authorea.com/users/3858/articles/18000/_show_article
+- https://github.com/sr320/paper-Temp-stress
