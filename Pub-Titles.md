@@ -28,6 +28,7 @@ List out tentative publication titles and corresponding url if a draft has been 
 6) **Ostrea lurida anesthesia** ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 - https://docs.google.com/document/d/1hdy7NU7wLdXbA-_BqhF9dyfrD-TWqfrz2c7Yj0DRE_Y/edit?usp=sharing
+- https://github.com/sr320/LabDocs/issues/38
 
 7) **Up in Arms: Immune and Nervous System Response To Sea Star Wasting Disease** ![status](https://img.shields.io/badge/pub--a--thon%20status-very%20close-blue.svg)
 
