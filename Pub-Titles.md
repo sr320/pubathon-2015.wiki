@@ -32,6 +32,8 @@ List out tentative publication titles and corresponding url if a draft has been 
 
 7) **Up in Arms: Immune and Nervous System Response To Sea Star Wasting Disease** ![status](https://img.shields.io/badge/pub--a--thon%20status-very%20close-blue.svg)
 
+- https://github.com/sr320/eimd-sswd
+
 8) **Influence of Ethynl-Estradiol on DNA Methylation in oysters** ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 - https://docs.google.com/document/d/1JaXBgDP_BECybpc4RKxhRPYqiaH9Mj2hMvo68tlt-n4/edit
