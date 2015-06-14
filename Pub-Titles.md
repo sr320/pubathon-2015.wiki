@@ -56,3 +56,8 @@ List out tentative publication titles and corresponding url if a draft has been 
 
 - https://www.authorea.com/users/3858/articles/18000/_show_article
 - https://github.com/sr320/paper-Temp-stress
+
+
+14) **Comparison of Olympia oyster larval performance from three populations in Puget Sound** ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
+
+- https://docs.google.com/document/d/1sx5ARB8pAzIDD9I8zYPgR3NKmfZY_4YXqtkqnGAG2f0/edit?usp=sharing
