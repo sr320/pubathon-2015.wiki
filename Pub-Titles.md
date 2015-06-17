@@ -35,7 +35,7 @@
 
 8) **Influence of Ethynl-Estradiol on DNA Methylation in oysters** ![status](https://img.shields.io/badge/pub--a--thon%20status-very%20close-blue.svg)
 
-- https://github.com/sr320/paper-Oyster-EE2/blob/master/md-Manuscript.md
+- https://github.com/sr320/paper-Oyster-EE2/
 - https://docs.google.com/document/d/1JaXBgDP_BECybpc4RKxhRPYqiaH9Mj2hMvo68tlt-n4/edit
 
 9) **Protein expression profiles during sexual maturation in Geoduck** ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
