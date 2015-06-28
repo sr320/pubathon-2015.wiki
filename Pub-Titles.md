@@ -48,7 +48,7 @@
 
 11) **Abalone transcriptome** ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-12) **Isolation of the Genes Responsible for Bioluminescence in Ptilosarcus gurneyi** ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
+12) **Isolation of the Genes Responsible for Bioluminescence in Ptilosarcus gurneyi** ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 - https://docs.google.com/document/d/1cmJKgJZ55wJTxqHJyjghMW-6cflsoIo8eL9vNCIkAy8/edit?usp=sharing
 
