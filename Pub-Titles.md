@@ -1,5 +1,5 @@
 
-1) **Germline DNA methylation in six species of reef corals: patterns and potential roles in response to environmental change** ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg) _Molecular Ecology_
+1) Germline DNA methylation in six species of reef corals: patterns and potential roles in response to environmental change ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg) _Molecular Ecology_
 
 - https://www.authorea.com/users/16716/articles/18248/_show_article
 - https://github.com/jldimond/Coral-CpG-ratio-MS
@@ -11,6 +11,7 @@
 
 3) Indication of family-specific DNA methylation patterns in developing oysters ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg) _Molecular Ecology_
 
+- https://www.dropbox.com/ow/msft/edit/home/Publications/O.luridaSurveyJSR_v1.docx?hpt_click_ts=1435687390585
 - http://biorxiv.org/content/early/2015/03/13/012831
 - https://github.com/che625/olson-ms-nb
 
