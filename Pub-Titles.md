@@ -14,7 +14,7 @@
 - http://biorxiv.org/content/early/2015/03/13/012831
 - https://github.com/che625/olson-ms-nb
 
-4) **Evidence of *Ostrea lurida* (Carpenter 1864) population structure in Puget Sound, WA** ![status](https://img.shields.io/badge/pub--a--thon%20status-very%20close-blue.svg)
+4) **Evidence of *Ostrea lurida* (Carpenter 1864) population structure in Puget Sound, WA** ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg) _JSR_
 
 - https://www.dropbox.com/ow/msft/edit/home/Publications/O.luridaSurveyJSR_v1.docx?hpt_click_ts=1435687390585
 - https://peerj.com/preprints/704v2/
