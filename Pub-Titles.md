@@ -63,3 +63,5 @@
 14) **Comparison of Olympia oyster larval performance from three populations in Puget Sound** ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 - https://docs.google.com/document/d/1sx5ARB8pAzIDD9I8zYPgR3NKmfZY_4YXqtkqnGAG2f0/edit?usp=sharing
+
+14) **Determination of Geoduck  (Panopea generosa) sex through identification of gender- and reproduction-associated proteins** ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
