@@ -65,3 +65,5 @@
 - https://docs.google.com/document/d/1sx5ARB8pAzIDD9I8zYPgR3NKmfZY_4YXqtkqnGAG2f0/edit?usp=sharing
 
 14) **Determination of Geoduck  (Panopea generosa) sex through identification of gender- and reproduction-associated proteins** ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+- https://docs.google.com/document/d/1y-tYILgL0CJXYl1REl67167CPA0nK3sP4WabVMaeOP0/edit?ts=563c5bcc
