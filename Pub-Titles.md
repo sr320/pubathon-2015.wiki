@@ -35,7 +35,7 @@
 - http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0133053
 - https://github.com/sr320/eimd-sswd
 
-8) **Influence of Ethynl-Estradiol on DNA Methylation in oysters** ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg) _GitHub_
+8) **Influence of Ethynl-Estradiol on DNA Methylation in oysters** ![status](https://img.shields.io/badge/pub--a--thon%20status-PUBLISHED-green.svg) _GitHub_
 
 - https://github.com/sr320/paper-Oyster-EE2/
 - https://docs.google.com/document/d/1JaXBgDP_BECybpc4RKxhRPYqiaH9Mj2hMvo68tlt-n4/edit
