@@ -1,12 +1,27 @@
 
+6) **Ostrea lurida anesthesia** ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+- https://docs.google.com/document/d/1hdy7NU7wLdXbA-_BqhF9dyfrD-TWqfrz2c7Yj0DRE_Y/edit?usp=sharing
+- https://github.com/sr320/LabDocs/issues/38
+
+
+2) **Influence of breeding design on genetic diversity in a brooding oyster, Ostrea lurida** ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+- https://docs.google.com/document/d/1C-xshX1Gg_-ZiSBs45mvNrandACARDHv3CIK1haAh4U/edit?usp=sharing
+
+
+9) **Protein expression profiles during sexual maturation in Geoduck** ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
+
+- https://docs.google.com/document/d/11zGFXFa4ODBjBVRXOH3-ly2NQ7w3LrrpGce4w31PflA/edit?usp=sharing
+
+---
+
 1) Germline DNA methylation in six species of reef corals: patterns and potential roles in response to environmental change ![status](https://img.shields.io/badge/pub--a--thon%20status-PUBLISHED-green.svg) _Molecular Ecology_
 
 - https://www.authorea.com/users/16716/articles/18248/_show_article
 - https://github.com/jldimond/Coral-CpG-ratio-MS
 
-2) **Influence of breeding design on genetic diversity in a brooding oyster, Ostrea lurida** ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-- https://docs.google.com/document/d/1C-xshX1Gg_-ZiSBs45mvNrandACARDHv3CIK1haAh4U/edit?usp=sharing
 
 
 3) Indication of family-specific DNA methylation patterns in developing oysters ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg) _Molecular Ecology_
@@ -25,10 +40,7 @@
 - https://github.com/jheare/Resilience-Project/blob/master/Materials-Methods.md
 - https://github.com/jheare/Resilience-Project
 
-6) **Ostrea lurida anesthesia** ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-- https://docs.google.com/document/d/1hdy7NU7wLdXbA-_BqhF9dyfrD-TWqfrz2c7Yj0DRE_Y/edit?usp=sharing
-- https://github.com/sr320/LabDocs/issues/38
 
 7) Up in Arms: Immune and Nervous System Response To Sea Star Wasting Disease ![status](https://img.shields.io/badge/pub--a--thon%20status-PUBLISHED-green.svg) _PlosONE_
 
@@ -40,9 +52,7 @@
 - https://github.com/sr320/paper-Oyster-EE2/
 - https://docs.google.com/document/d/1JaXBgDP_BECybpc4RKxhRPYqiaH9Mj2hMvo68tlt-n4/edit
 
-9) **Protein expression profiles during sexual maturation in Geoduck** ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
-- https://docs.google.com/document/d/11zGFXFa4ODBjBVRXOH3-ly2NQ7w3LrrpGce4w31PflA/edit?usp=sharing
 
 10) **Transcriptome sequencing in the Olympia oyster** ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
